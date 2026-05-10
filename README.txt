@@ -9,7 +9,7 @@ pip install -r requirements.txt
 https://stockfishchess.org/download/
 
 Place the binary inside:
-
+  
 engine/stockfish
 
 3. Run server
