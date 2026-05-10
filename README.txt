@@ -13,7 +13,7 @@ Place the binary inside:
 engine/stockfish
 
 3. Run server
-
+ 
 python server.py
 
 4. Open
